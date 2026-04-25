@@ -1,0 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@200;400;600;700&display=swap");
+
+.mainback {
+  min-height: 93vh;
+  display: flex;
+  padding: 10px 0;
+  background-color: #0f0f1a;
+}
+
+.page {
+  width: 100%;
+}
+
+.heading {
+  font-size: 60px;
+  font-family: "Work Sans", sans-serif;
+  padding: 5px 10px;
+  color: #ffffff;
+  font-weight: 700;
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+hr {
+  border-color: #3a3a5c;
+  margin-bottom: 20px;
+}
+
+@media only screen and (max-width: 600px) {
+  .heading {
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+  }
+}
